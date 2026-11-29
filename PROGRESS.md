@@ -1,8 +1,8 @@
 # Progress
 
-Generated 2026-11-28 20:33 UTC from the task board by `tools/progress.py`. Do not edit by hand.
+Generated 2026-11-29 07:56 UTC from the task board by `tools/progress.py`. Do not edit by hand.
 
-**51 of 178 tasks done** `██████··············` · 4 in progress · 61 ready to take · 62 waiting on others · 48 pull requests merged by 1 contributors
+**51 of 178 tasks done** `██████··············` · 4 in progress · 63 ready to take · 60 waiting on others · 48 pull requests merged by 1 contributors
 
 ![Tasks by area](images/progress.svg)
 
@@ -43,7 +43,7 @@ Legend: ✅ done · 🔨 in progress · 🟦 ready to take · ⏳ waiting on oth
 | memory | `··········` | 0 | 0 | 2 | 1 |
 | ps5 | `··········` | 0 | 2 | 1 | 1 |
 | recomp | `██████····` | 17 | 0 | 2 | 11 |
-| unsorted | `████······` | 5 | 1 | 4 | 4 |
+| unsorted | `████······` | 5 | 1 | 6 | 2 |
 
 ## Phase 0: Foundation
 
@@ -246,11 +246,11 @@ Legend: ✅ done · 🔨 in progress · 🟦 ready to take · ⏳ waiting on oth
 | 🟦 | [#221](https://github.com/rdna2-commons/rdna2-commons/issues/221) PS5-C: shader recompiler resolves resources indexed from constant buffers | shaders | — |
 | 🟦 | [#223](https://github.com/rdna2-commons/rdna2-commons/issues/223) PS5-E: readiness is measured after every run and the table updates itself | diagnostics | — |
 | 🟦 | [#236](https://github.com/rdna2-commons/rdna2-commons/issues/236) PS5: a local patch so the title renders at the host's aspect and size (ultrawide, cheaper than 4K) | ps5 | — |
+| 🟦 | [#242](https://github.com/rdna2-commons/rdna2-commons/issues/242) Finish #165: Engine: cache on-demand compute shader translations | unsorted | — |
+| 🟦 | [#243](https://github.com/rdna2-commons/rdna2-commons/issues/243) Finish #150: Check that resident TFE image loads preserve status | unsorted | — |
 | ⏳ | [#154](https://github.com/rdna2-commons/rdna2-commons/issues/154) Schedule translation on runtime pipeline cache misses and retain the placeholder while pending | unsorted | — |
 | ⏳ | [#155](https://github.com/rdna2-commons/rdna2-commons/issues/155) Retry pipeline creation with completed shader entries and verify cold and warm runtime execution | unsorted | — |
 | ⏳ | [#220](https://github.com/rdna2-commons/rdna2-commons/issues/220) PS5-B: get from the first menu into the world and record the first blocker | ps5 | — |
-| ⏳ | [#242](https://github.com/rdna2-commons/rdna2-commons/issues/242) Finish #165: Engine: cache on-demand compute shader translations | unsorted | — |
-| ⏳ | [#243](https://github.com/rdna2-commons/rdna2-commons/issues/243) Finish #150: Check that resident TFE image loads preserve status | unsorted | — |
 | ✅ | [#151](https://github.com/rdna2-commons/rdna2-commons/issues/151) Track A on the VIctory runtime, with the track B entry point | unsorted | @DeSunShine |
 | ✅ | [#164](https://github.com/rdna2-commons/rdna2-commons/issues/164) docs/track-b.md: track B is generated on the player's machine | docs | @DeSunShine |
 | ✅ | [#180](https://github.com/rdna2-commons/rdna2-commons/issues/180) Sync VIctory: 319 upstream commits, with the open fixes for the device removal | unsorted | @DeSunShine |

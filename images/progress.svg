@@ -86,8 +86,8 @@
 <text x="10" y="575" fill="#1f2328">unsorted</text>
 <rect x="110.0" y="563" width="167.9" height="16" fill="#2da44e"/>
 <rect x="277.9" y="563" width="33.6" height="16" fill="#bf8700"/>
-<rect x="311.4" y="563" width="134.3" height="16" fill="#0969da"/>
-<rect x="445.7" y="563" width="134.3" height="16" fill="#d0d7de"/>
+<rect x="311.4" y="563" width="201.4" height="16" fill="#0969da"/>
+<rect x="512.9" y="563" width="67.1" height="16" fill="#d0d7de"/>
 <text x="588" y="575" fill="#57606a">5/14</text>
 <rect x="10" y="590" width="12" height="12" fill="#2da44e"/>
 <text x="27" y="600" fill="#57606a">done</text>
