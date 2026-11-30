@@ -61,8 +61,7 @@
 <rect x="110.0" y="407" width="470.0" height="16" fill="#0969da"/>
 <text x="588" y="419" fill="#57606a">0/1</text>
 <text x="10" y="445" fill="#1f2328">gpu</text>
-<rect x="110.0" y="433" width="36.2" height="16" fill="#bf8700"/>
-<rect x="146.2" y="433" width="72.3" height="16" fill="#0969da"/>
+<rect x="110.0" y="433" width="108.5" height="16" fill="#0969da"/>
 <rect x="218.5" y="433" width="361.5" height="16" fill="#d0d7de"/>
 <text x="588" y="445" fill="#57606a">0/13</text>
 <text x="10" y="471" fill="#1f2328">hooking</text>
@@ -85,8 +84,7 @@
 <text x="588" y="549" fill="#57606a">17/30</text>
 <text x="10" y="575" fill="#1f2328">unsorted</text>
 <rect x="110.0" y="563" width="167.9" height="16" fill="#2da44e"/>
-<rect x="277.9" y="563" width="33.6" height="16" fill="#bf8700"/>
-<rect x="311.4" y="563" width="201.4" height="16" fill="#0969da"/>
+<rect x="277.9" y="563" width="235.0" height="16" fill="#0969da"/>
 <rect x="512.9" y="563" width="67.1" height="16" fill="#d0d7de"/>
 <text x="588" y="575" fill="#57606a">5/14</text>
 <rect x="10" y="590" width="12" height="12" fill="#2da44e"/>

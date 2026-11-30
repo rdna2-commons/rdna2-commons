@@ -1,8 +1,8 @@
 # Progress
 
-Generated 2026-11-29 07:56 UTC from the task board by `tools/progress.py`. Do not edit by hand.
+Generated 2026-11-30 08:58 UTC from the task board by `tools/progress.py`. Do not edit by hand.
 
-**51 of 178 tasks done** `██████··············` · 4 in progress · 63 ready to take · 60 waiting on others · 48 pull requests merged by 1 contributors
+**51 of 178 tasks done** `██████··············` · 2 in progress · 65 ready to take · 60 waiting on others · 48 pull requests merged by 1 contributors
 
 ![Tasks by area](images/progress.svg)
 
@@ -38,12 +38,12 @@ Legend: ✅ done · 🔨 in progress · 🟦 ready to take · ⏳ waiting on oth
 | diagnostics | `██········` | 1 | 0 | 4 | 0 |
 | difftest | `███·······` | 2 | 0 | 0 | 4 |
 | engine | `··········` | 0 | 0 | 1 | 0 |
-| gpu | `··········` | 0 | 1 | 2 | 10 |
+| gpu | `··········` | 0 | 0 | 3 | 10 |
 | hooking | `··········` | 0 | 0 | 1 | 3 |
 | memory | `··········` | 0 | 0 | 2 | 1 |
 | ps5 | `··········` | 0 | 2 | 1 | 1 |
 | recomp | `██████····` | 17 | 0 | 2 | 11 |
-| unsorted | `████······` | 5 | 1 | 6 | 2 |
+| unsorted | `████······` | 5 | 0 | 7 | 2 |
 
 ## Phase 0: Foundation
 
@@ -114,7 +114,6 @@ Legend: ✅ done · 🔨 in progress · 🟦 ready to take · ⏳ waiting on oth
 
 | | Task | Area | Who |
 |---|---|---|---|
-| 🔨 | [#130](https://github.com/rdna2-commons/rdna2-commons/issues/130) cs_imgload_tfe and cs_imgload_d16_tfe fail on llvmpipe | gpu | @avt0m4t48 |
 | 🟦 | [#48](https://github.com/rdna2-commons/rdna2-commons/issues/48) Loader: read the load-config directory | cpu | — |
 | 🟦 | [#50](https://github.com/rdna2-commons/rdna2-commons/issues/50) Local minidumps on crash, never uploaded | diagnostics | — |
 | 🟦 | [#51](https://github.com/rdna2-commons/rdna2-commons/issues/51) Function map file (RVA, size, name, source) | diagnostics | — |
@@ -143,6 +142,7 @@ Legend: ✅ done · 🔨 in progress · 🟦 ready to take · ⏳ waiting on oth
 | 🟦 | [#121](https://github.com/rdna2-commons/rdna2-commons/issues/121) GameInput keyboard and mouse | input | — |
 | 🟦 | [#122](https://github.com/rdna2-commons/rdna2-commons/issues/122) XInput shim on SDL3 | input | — |
 | 🟦 | [#125](https://github.com/rdna2-commons/rdna2-commons/issues/125) Before/after comparison of local runs | infra | — |
+| 🟦 | [#130](https://github.com/rdna2-commons/rdna2-commons/issues/130) cs_imgload_tfe and cs_imgload_d16_tfe fail on llvmpipe | gpu | — |
 | 🟦 | [#132](https://github.com/rdna2-commons/rdna2-commons/issues/132) crt_timed_wait is flaky on hosted Windows runners | infra | — |
 | 🟦 | [#136](https://github.com/rdna2-commons/rdna2-commons/issues/136) Sampling profiler in the runtime (hot functions by module+offset) | diagnostics | — |
 | 🟦 | [#137](https://github.com/rdna2-commons/rdna2-commons/issues/137) Compare the engine with VIctory per subsystem; port where VIctory is ahead | engine | — |
@@ -234,10 +234,10 @@ Legend: ✅ done · 🔨 in progress · 🟦 ready to take · ⏳ waiting on oth
 
 | | Task | Area | Who |
 |---|---|---|---|
-| 🔨 | [#153](https://github.com/rdna2-commons/rdna2-commons/issues/153) Translate one compute shader out of process and atomically cache its ShaderLibrary entry \| depends: | unsorted | @avt0m4t48 |
 | 🔨 | [#219](https://github.com/rdna2-commons/rdna2-commons/issues/219) PS5-A: the first menu fills the whole output, not the top-left quarter | ps5 | @DeSunShine |
 | 🔨 | [#237](https://github.com/rdna2-commons/rdna2-commons/issues/237) PS5: find what makes start-up take about 20 seconds before the first menu | ps5 | @DeSunShine |
 | 🟦 | [#146](https://github.com/rdna2-commons/rdna2-commons/issues/146) runtime: CreateCommandListX is refused on the PC (list type vs allocator type) | unsorted | — |
+| 🟦 | [#153](https://github.com/rdna2-commons/rdna2-commons/issues/153) Translate one compute shader out of process and atomically cache its ShaderLibrary entry \| depends: | unsorted | — |
 | 🟦 | [#162](https://github.com/rdna2-commons/rdna2-commons/issues/162) commons CLI in Rust: title run, report, BCPack fetch and build check in one binary | infra | — |
 | 🟦 | [#163](https://github.com/rdna2-commons/rdna2-commons/issues/163) Say which code is ours to rewrite and which is synced from upstream | docs | — |
 | 🟦 | [#204](https://github.com/rdna2-commons/rdna2-commons/issues/204) Finish #147: runtime: console device slots 73, 61 and 108 on the retail title | unsorted | — |
