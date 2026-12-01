@@ -1,8 +1,8 @@
 # Progress
 
-Generated 2026-11-30 08:58 UTC from the task board by `tools/progress.py`. Do not edit by hand.
+Generated 2026-12-01 03:09 UTC from the task board by `tools/progress.py`. Do not edit by hand.
 
-**51 of 178 tasks done** `██████··············` · 2 in progress · 65 ready to take · 60 waiting on others · 48 pull requests merged by 1 contributors
+**51 of 178 tasks done** `██████··············` · 1 in progress · 66 ready to take · 60 waiting on others · 48 pull requests merged by 1 contributors
 
 ![Tasks by area](images/progress.svg)
 
@@ -41,7 +41,7 @@ Legend: ✅ done · 🔨 in progress · 🟦 ready to take · ⏳ waiting on oth
 | gpu | `··········` | 0 | 0 | 3 | 10 |
 | hooking | `··········` | 0 | 0 | 1 | 3 |
 | memory | `··········` | 0 | 0 | 2 | 1 |
-| ps5 | `··········` | 0 | 2 | 1 | 1 |
+| ps5 | `··········` | 0 | 1 | 2 | 1 |
 | recomp | `██████····` | 17 | 0 | 2 | 11 |
 | unsorted | `████······` | 5 | 0 | 7 | 2 |
 
@@ -234,7 +234,6 @@ Legend: ✅ done · 🔨 in progress · 🟦 ready to take · ⏳ waiting on oth
 
 | | Task | Area | Who |
 |---|---|---|---|
-| 🔨 | [#219](https://github.com/rdna2-commons/rdna2-commons/issues/219) PS5-A: the first menu fills the whole output, not the top-left quarter | ps5 | @DeSunShine |
 | 🔨 | [#237](https://github.com/rdna2-commons/rdna2-commons/issues/237) PS5: find what makes start-up take about 20 seconds before the first menu | ps5 | @DeSunShine |
 | 🟦 | [#146](https://github.com/rdna2-commons/rdna2-commons/issues/146) runtime: CreateCommandListX is refused on the PC (list type vs allocator type) | unsorted | — |
 | 🟦 | [#153](https://github.com/rdna2-commons/rdna2-commons/issues/153) Translate one compute shader out of process and atomically cache its ShaderLibrary entry \| depends: | unsorted | — |
@@ -243,6 +242,7 @@ Legend: ✅ done · 🔨 in progress · 🟦 ready to take · ⏳ waiting on oth
 | 🟦 | [#204](https://github.com/rdna2-commons/rdna2-commons/issues/204) Finish #147: runtime: console device slots 73, 61 and 108 on the retail title | unsorted | — |
 | 🟦 | [#205](https://github.com/rdna2-commons/rdna2-commons/issues/205) Finish #145: local_run: no report when the title never started | unsorted | — |
 | 🟦 | [#206](https://github.com/rdna2-commons/rdna2-commons/issues/206) Finish #143: Live board and badges; banner layout; full current translations | unsorted | — |
+| 🟦 | [#219](https://github.com/rdna2-commons/rdna2-commons/issues/219) PS5-A: the first menu fills the whole output, not the top-left quarter | ps5 | — |
 | 🟦 | [#221](https://github.com/rdna2-commons/rdna2-commons/issues/221) PS5-C: shader recompiler resolves resources indexed from constant buffers | shaders | — |
 | 🟦 | [#223](https://github.com/rdna2-commons/rdna2-commons/issues/223) PS5-E: readiness is measured after every run and the table updates itself | diagnostics | — |
 | 🟦 | [#236](https://github.com/rdna2-commons/rdna2-commons/issues/236) PS5: a local patch so the title renders at the host's aspect and size (ultrawide, cheaper than 4K) | ps5 | — |
