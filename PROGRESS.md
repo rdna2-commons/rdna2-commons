@@ -1,8 +1,8 @@
 # Progress
 
-Generated 2026-12-01 03:09 UTC from the task board by `tools/progress.py`. Do not edit by hand.
+Generated 2026-12-02 03:32 UTC from the task board by `tools/progress.py`. Do not edit by hand.
 
-**51 of 178 tasks done** `██████··············` · 1 in progress · 66 ready to take · 60 waiting on others · 48 pull requests merged by 1 contributors
+**51 of 178 tasks done** `██████··············` · 0 in progress · 67 ready to take · 60 waiting on others · 48 pull requests merged by 1 contributors
 
 ![Tasks by area](images/progress.svg)
 
@@ -41,7 +41,7 @@ Legend: ✅ done · 🔨 in progress · 🟦 ready to take · ⏳ waiting on oth
 | gpu | `··········` | 0 | 0 | 3 | 10 |
 | hooking | `··········` | 0 | 0 | 1 | 3 |
 | memory | `··········` | 0 | 0 | 2 | 1 |
-| ps5 | `··········` | 0 | 1 | 2 | 1 |
+| ps5 | `··········` | 0 | 0 | 3 | 1 |
 | recomp | `██████····` | 17 | 0 | 2 | 11 |
 | unsorted | `████······` | 5 | 0 | 7 | 2 |
 
@@ -234,7 +234,6 @@ Legend: ✅ done · 🔨 in progress · 🟦 ready to take · ⏳ waiting on oth
 
 | | Task | Area | Who |
 |---|---|---|---|
-| 🔨 | [#237](https://github.com/rdna2-commons/rdna2-commons/issues/237) PS5: find what makes start-up take about 20 seconds before the first menu | ps5 | @DeSunShine |
 | 🟦 | [#146](https://github.com/rdna2-commons/rdna2-commons/issues/146) runtime: CreateCommandListX is refused on the PC (list type vs allocator type) | unsorted | — |
 | 🟦 | [#153](https://github.com/rdna2-commons/rdna2-commons/issues/153) Translate one compute shader out of process and atomically cache its ShaderLibrary entry \| depends: | unsorted | — |
 | 🟦 | [#162](https://github.com/rdna2-commons/rdna2-commons/issues/162) commons CLI in Rust: title run, report, BCPack fetch and build check in one binary | infra | — |
@@ -246,6 +245,7 @@ Legend: ✅ done · 🔨 in progress · 🟦 ready to take · ⏳ waiting on oth
 | 🟦 | [#221](https://github.com/rdna2-commons/rdna2-commons/issues/221) PS5-C: shader recompiler resolves resources indexed from constant buffers | shaders | — |
 | 🟦 | [#223](https://github.com/rdna2-commons/rdna2-commons/issues/223) PS5-E: readiness is measured after every run and the table updates itself | diagnostics | — |
 | 🟦 | [#236](https://github.com/rdna2-commons/rdna2-commons/issues/236) PS5: a local patch so the title renders at the host's aspect and size (ultrawide, cheaper than 4K) | ps5 | — |
+| 🟦 | [#237](https://github.com/rdna2-commons/rdna2-commons/issues/237) PS5: find what makes start-up take about 20 seconds before the first menu | ps5 | — |
 | 🟦 | [#242](https://github.com/rdna2-commons/rdna2-commons/issues/242) Finish #165: Engine: cache on-demand compute shader translations | unsorted | — |
 | 🟦 | [#243](https://github.com/rdna2-commons/rdna2-commons/issues/243) Finish #150: Check that resident TFE image loads preserve status | unsorted | — |
 | ⏳ | [#154](https://github.com/rdna2-commons/rdna2-commons/issues/154) Schedule translation on runtime pipeline cache misses and retain the placeholder while pending | unsorted | — |
